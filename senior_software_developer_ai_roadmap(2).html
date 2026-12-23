@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A 12-month roadmap for senior software engineering and AI engineering, with LinkedIn Learning courses, documentation, projects, and progress tracking.">
+<title>Senior Software Developer + AI Engineer Roadmap</title>
+<style>
+:root{--bg:#f5f7fb;--panel:#fff;--ink:#172033;--muted:#64748b;--line:#e2e8f0;--brand:#3157d5;--brand2:#173b9b;--soft:#edf2ff;--green:#13795b;--shadow:0 10px 30px rgba(20,35,70,.07)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--brand);text-decoration:none}a:hover{text-decoration:underline}.wrap{max-width:1180px;margin:auto;padding:24px}
+.hero{background:linear-gradient(125deg,#142b67,#3157d5 65%,#5476e8);color:#fff;border-radius:24px;padding:42px;box-shadow:var(--shadow)}
+.eyebrow{text-transform:uppercase;letter-spacing:.13em;font-size:12px;font-weight:800;opacity:.8}.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.1;margin:12px 0}.hero p{max-width:780px;color:#e5eaff;font-size:17px}
+.pills{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}.pill{border:1px solid #ffffff55;background:#ffffff16;border-radius:999px;padding:6px 12px;font-size:13px}
+.layout{display:grid;grid-template-columns:245px minmax(0,1fr);gap:22px;margin-top:22px}.side{position:sticky;top:16px;align-self:start;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow)}.side strong{display:block;margin-bottom:10px}.side a{display:block;padding:7px 9px;border-radius:8px;color:#334155;font-size:13px}.side a:hover{background:var(--soft);text-decoration:none}
+main{min-width:0}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px;margin-bottom:18px;box-shadow:var(--shadow)}h2{font-size:24px;line-height:1.25;margin:0 0 12px}h3{font-size:18px;margin:20px 0 8px}h4{font-size:15px;margin:14px 0 5px}.sub{color:var(--muted);margin-top:-4px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.mini{border:1px solid var(--line);border-radius:12px;padding:15px;background:#fcfdff}.mini b{display:block;margin-bottom:4px}.tag{display:inline-block;background:var(--soft);color:var(--brand2);border-radius:6px;padding:2px 8px;font-size:12px;font-weight:700;margin:2px}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}th,td{text-align:left;padding:10px 11px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#f8faff;color:#334155;font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+ul{padding-left:21px;margin:8px 0}li{margin:4px 0}.course{border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0}.course .meta{font-size:12px;color:var(--muted);margin-top:4px}.course p{margin:6px 0}.course a.title{font-weight:750}
+details{border:1px solid var(--line);border-radius:12px;margin:10px 0;background:#fff}summary{cursor:pointer;padding:13px 15px;font-weight:750}details .inside{padding:0 16px 15px}.checklist label{display:flex;gap:9px;align-items:flex-start;margin:8px 0;cursor:pointer}.checklist input{margin-top:5px;accent-color:var(--brand);width:16px;height:16px;flex:none}
+.progressbox{background:#f8faff;border:1px solid var(--line);border-radius:12px;padding:16px}.bar{height:10px;background:#e5eaf5;border-radius:99px;overflow:hidden;margin:9px 0}.bar span{display:block;height:100%;width:0;background:var(--brand);transition:width .2s}.small{font-size:13px;color:var(--muted)}.callout{border-left:4px solid var(--brand);background:#f2f5ff;padding:13px 16px;border-radius:0 10px 10px 0;margin:14px 0}.btn{display:inline-block;background:var(--brand);color:white;padding:9px 14px;border-radius:9px;font-weight:700}.btn:hover{background:var(--brand2);text-decoration:none}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:25px}
+@media(max-width:850px){.layout{grid-template-columns:1fr}.side{position:static}.side nav{display:grid;grid-template-columns:repeat(2,1fr)}.hero{padding:28px}.grid{grid-template-columns:1fr}}
+@media print{body{background:white}.side,.btn{display:none}.layout{display:block}.card,.hero{box-shadow:none;break-inside:avoid}.hero{background:#2446a8!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}details{break-inside:avoid}a{color:#173b9b}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+ <div class="eyebrow">Career development plan · 2026 edition</div>
+ <h1>Senior Software Developer<br>+ AI Engineer Roadmap</h1>
+ <p>A practical, project-led curriculum to grow into a senior full-stack or backend engineer who can design, ship, scale, and operate AI-powered products.</p>
+ <div class="pills"><span class="pill">12-month suggested plan</span><span class="pill">Software engineering + AI</span><span class="pill">LinkedIn Learning included</span><span class="pill">Progress tracking</span></div>
+</header>
+
+<div class="layout">
+<aside class="side">
+ <strong>Navigate roadmap</strong>
+ <nav>
+  <a href="#overview">Overview</a><a href="#plan">12-month plan</a><a href="#programming">Programming</a><a href="#frontend">Frontend</a><a href="#backend">Backend</a><a href="#data">Databases</a><a href="#dsa">DSA</a><a href="#design">System design</a><a href="#cloud">Cloud & DevOps</a><a href="#ml">ML foundations</a><a href="#genai">Generative AI</a><a href="#projects">Portfolio projects</a><a href="#interviews">Interviews</a><a href="#routine">Weekly routine</a>
+ </nav>
+ <div class="progressbox" style="margin-top:16px">
+  <b>My learning progress</b>
+  <div class="bar"><span id="progressBar"></span></div>
+  <div class="small" id="progressText">0 of 0 topics completed</div>
+  <button class="btn" style="border:0;margin-top:10px;cursor:pointer" onclick="window.print()">Print / Save PDF</button>
+ </div>
+</aside>
+
+<main>
+<section class="card" id="overview">
+<h2>How to use this roadmap</h2>
+<p class="sub">Treat this as a structured syllabus, not a race to finish videos. Learn a concept, implement it, test it, document it, and explain the trade-offs.</p>
+<div class="grid">
+ <div class="mini"><b>Software engineering · 50%</b><span>Programming, frontend, backend, databases, DSA, architecture, reliability.</span></div>
+ <div class="mini"><b>AI engineering · 35%</b><span>ML foundations, LLM APIs, RAG, agents, evaluation, security, deployment.</span></div>
+ <div class="mini"><b>Cloud & operations · 15%</b><span>Linux, Docker, CI/CD, cloud infrastructure, observability.</span></div>
+ <div class="mini"><b>Target outcome</b><span>Three to five production-style projects, strong design skills, and interview readiness.</span></div>
+</div>
+<div class="callout"><b>Important:</b> A senior title depends on demonstrated engineering judgment, ownership, delivery, mentoring, and production experience—not simply completing courses. If you already know a topic, take the assessment/project and move ahead.</div>
+</section>
+
+<section class="card" id="plan">
+<h2>12-month study plan</h2>
+<p class="sub">Suggested sequence. Adjust the pace to your current experience and available study hours.</p>
+<table><thead><tr><th>Period</th><th>Focus</th><th>Milestone / deliverable</th></tr></thead><tbody>
+<tr><td>Month 1</td><td>JavaScript, TypeScript, Python, DSA baseline</td><td>Typed utilities, Python API exercises, 25–30 DSA problems</td></tr>
+<tr><td>Month 2</td><td>React, Next.js, frontend architecture</td><td>Accessible, tested dashboard</td></tr>
+<tr><td>Month 3</td><td>Node.js, NestJS, FastAPI, API design</td><td>Authenticated REST API with tests</td></tr>
+<tr><td>Month 4</td><td>PostgreSQL, Redis, MongoDB, data modeling</td><td>Optimized data layer with migrations and caching</td></tr>
+<tr><td>Month 5</td><td>LLD, design patterns, clean architecture</td><td>Documented modular application design</td></tr>
+<tr><td>Month 6</td><td>HLD, distributed systems, messaging</td><td>Design and prototype a scalable service</td></tr>
+<tr><td>Month 7</td><td>Linux, Docker, CI/CD, cloud fundamentals</td><td>Deploy a containerized application</td></tr>
+<tr><td>Month 8</td><td>Python for data, ML and evaluation basics</td><td>Train and evaluate a small ML model</td></tr>
+<tr><td>Month 9</td><td>LLMs, prompt design, model APIs, embeddings</td><td>Streaming AI application with structured outputs</td></tr>
+<tr><td>Month 10</td><td>RAG, vector search, agents, MCP</td><td>Document assistant with tool use and citations</td></tr>
+<tr><td>Month 11</td><td>AI evaluation, safety, MLOps, monitoring</td><td>Evaluate and deploy an AI service</td></tr>
+<tr><td>Month 12</td><td>Capstone, system design, interview practice</td><td>Portfolio, architecture case study, mock interviews</td></tr>
+</tbody></table>
+</section>
+
+<section class="card" id="programming">
+<h2>1. Programming foundations</h2>
+<h3>JavaScript and TypeScript — advanced</h3>
+<div class="checklist">
+<label><input type="checkbox">Execution context, call stack, event loop, task and microtask queues</label>
+<label><input type="checkbox">Lexical scope, closures, hoisting, TDZ, modules</label>
+<label><input type="checkbox">Prototypes, inheritance, classes, `this`, property descriptors</label>
+<label><input type="checkbox">Promises, async/await, error handling, concurrency patterns</label>
+<label><input type="checkbox">Functional programming, pure functions, composition, currying, memoization</label>
+<label><input type="checkbox">Memory management, garbage collection, leaks, profiling</label>
+<label><input type="checkbox">TypeScript generics, narrowing, mapped and conditional types, utility types</label>
+<label><input type="checkbox">Testing, linting, package management, build tooling</label>
+</div>
+<h3>Python — professional working level</h3>
+<div class="checklist">
+<label><input type="checkbox">Data structures, comprehensions, iterators, generators</label>
+<label><input type="checkbox">OOP, decorators, context managers, exceptions</label>
+<label><input type="checkbox">Type hints, Pydantic, virtual environments, packaging</label>
+<label><input type="checkbox">Asyncio, concurrency, multiprocessing basics</label>
+<label><input type="checkbox">pytest, logging, debugging, profiling</label>
+</div>
+<h4>Resources</h4>
+<ul><li><a href="https://javascript.info/" target="_blank" rel="noopener">JavaScript.info</a></li><li><a href="https://www.typescriptlang.org/docs/" target="_blank" rel="noopener">TypeScript Handbook</a></li><li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener">MDN JavaScript</a></li><li><a href="https://docs.python.org/3/tutorial/" target="_blank" rel="noopener">Official Python tutorial</a></li><li><a href="https://www.kaggle.com/learn/python" target="_blank" rel="noopener">Kaggle Python</a></li></ul>
+<h4>LinkedIn Learning</h4>
+<div class="course"><a class="title" href="https://www.linkedin.com/learning/paths/become-a-full-stack-web-developer" target="_blank" rel="noopener">Become a Full-Stack Web Developer</a><div class="meta">LinkedIn Learning path · broad web-development foundation; check the current course list and update notices.</div></div>
+</section>
+
+<section class="card" id="frontend">
+<h2>2. Frontend engineering</h2>
+<h3>React and Next.js</h3>
+<div class="checklist">
+<label><input type="checkbox">React rendering model, reconciliation, component composition</label>
+<label><input type="checkbox">Hooks: state, effects, refs, reducers, custom hooks</label>
+<label><input type="checkbox">State management: Context, Redux Toolkit, Zustand</label>
+<label><input type="checkbox">Server state, caching, invalidation, optimistic updates with TanStack Query</label>
+<label><input type="checkbox">Next.js routing, rendering strategies, server/client components</label>
+<label><input type="checkbox">Forms, validation, accessibility, responsive UI, design systems</label>
+<label><input type="checkbox">Performance profiling, code splitting, lazy loading, Core Web Vitals</label>
+<label><input type="checkbox">Security: XSS, CSRF, safe handling of tokens and user input</label>
+<label><input type="checkbox">Testing: Vitest/Jest, React Testing Library, Playwright</label>
+<label><input type="checkbox">WebSockets, streaming UI, error boundaries and observability</label>
+</div>
+<h4>LinkedIn Learning — recommended</h4>
+<div class="course"><a class="title" href="https://www.linkedin.com/learning/paths/explore-react-js-development" target="_blank" rel="noopener">Explore React.js Development</a><div class="meta">8 courses · about 19 hours · learning path</div><p>React foundations, application structure, state and building interfaces.</p></div>
+<div class="course"><a class="title" href="https://www.linkedin.com/learning/ai-for-react-developers" target="_blank" rel="noopener">AI for React Developers</a><div class="meta">1h 34m · Intermediate</div><p>Vercel AI SDK, streaming interfaces, generative AI functions and structured data in React/Next.js.</p></div>
+<h4>Official resources</h4><ul><li><a href="https://react.dev/learn" target="_blank" rel="noopener">React documentation</a></li><li><a href="https://nextjs.org/docs" target="_blank" rel="noopener">Next.js documentation</a></li><li><a href="https://tanstack.com/query/latest" target="_blank" rel="noopener">TanStack Query</a></li><li><a href="https://playwright.dev/docs/intro" target="_blank" rel="noopener">Playwright</a></li></ul>
+</section>
+
+<section class="card" id="backend">
+<h2>3. Backend engineering</h2>
+<h3>Node.js, NestJS and API engineering</h3>
+<div class="checklist">
+<label><input type="checkbox">Node.js runtime, event loop, streams, buffers and worker threads</label>
+<label><input type="checkbox">Express/Fastify fundamentals and NestJS modules/dependency injection</label>
+<label><input type="checkbox">Controllers, services, guards, pipes, interceptors and middleware</label>
+<label><input type="checkbox">REST conventions, pagination, filtering, versioning and OpenAPI</label>
+<label><input type="checkbox">Authentication: sessions, JWT, OAuth 2.0, OpenID Connect</label>
+<label><input type="checkbox">Authorization: RBAC, permissions and tenant isolation</label>
+<label><input type="checkbox">Queues, background jobs, retries, idempotency, rate limiting</label>
+<label><input type="checkbox">WebSockets, GraphQL, event-driven services and messaging</label>
+<label><input type="checkbox">Unit, integration and end-to-end testing; structured logs and tracing</label>
+</div>
+<h3>Python and FastAPI</h3>
+<div class="checklist">
+<label><input type="checkbox">FastAPI routing, dependency injection and Pydantic validation</label>
+<label><input type="checkbox">SQLAlchemy, async database access and migrations</label>
+<label><input type="checkbox">Streaming responses, background tasks and WebSockets</label>
+<label><input type="checkbox">Authentication, API documentation, testing and deployment</label>
+</div>
+<h4>LinkedIn Learning</h4>
+<div class="course"><a class="title" href="https://www.linkedin.com/learning/paths/explore-web-development-with-node-js" target="_blank" rel="noopener">Explore Web Development with Node.js</a><div class="meta">11 courses · about 26 hours</div><p>Node.js APIs, data access, testing, security and deployment.</p></div>
+<h4>Official resources</h4><ul><li><a href="https://nodejs.org/en/learn" target="_blank" rel="noopener">Node.js learning</a></li><li><a href="https://docs.nestjs.com/" target="_blank" rel="noopener">NestJS documentation</a></li><li><a href="https://fastapi.tiangolo.com/" target="_blank" rel="noopener">FastAPI documentation</a></li><li><a href="https://docs.pydantic.dev/latest/" target="_blank" rel="noopener">Pydantic</a></li><li><a href="https://docs.sqlalchemy.org/" target="_blank" rel="noopener">SQLAlchemy</a></li></ul>
+</section>
+
+<section class="card" id="data">
+<h2>4. Database engineering</h2>
+<table><thead><tr><th>Technology</th><th>Topics to master</th></tr></thead><tbody>
+<tr><td>PostgreSQL</td><td>Schema design, joins, indexes, EXPLAIN, transactions, isolation, locks, migrations, replication and partitioning.</td></tr>
+<tr><td>Redis</td><td>Caching strategies, TTL, eviction, sessions, pub/sub, distributed locks and cache invalidation.</td></tr>
+<tr><td>MongoDB</td><td>Document modeling, aggregation, indexes, transactions and consistency trade-offs.</td></tr>
+<tr><td>Vector search</td><td>Embeddings, similarity metrics, metadata filters, hybrid retrieval and vector indexes.</td></tr>
+</tbody></table>
+<div class="checklist">
+<label><input type="checkbox">ACID, normalization, denormalization and referential integrity</label>
+<label><input type="checkbox">Query plans, composite indexes and slow-query analysis</label>
+<label><input type="checkbox">Connection pooling, backups, recovery and data migrations</label>
+<label><input type="checkbox">Replication, sharding, partitioning and consistency trade-offs</label>
+</div>
+<ul><li><a href="https://www.postgresql.org/docs/" target="_blank" rel="noopener">PostgreSQL documentation</a></li><li><a href="https://redis.io/docs/latest/" target="_blank" rel="noopener">Redis documentation</a></li><li><a href="https://www.mongodb.com/docs/" target="_blank" rel="noopener">MongoDB documentation</a></li></ul>
+</section>
+
+<section class="card" id="dsa">
+<h2>5. Data structures and algorithms</h2>
+<table><thead><tr><th>Area</th><th>Topics</th></tr></thead><tbody>
+<tr><td>Foundations</td><td>Big-O, arrays, strings, hashing, sorting and searching</td></tr>
+<tr><td>Linear structures</td><td>Linked lists, stacks, queues, monotonic stack/queue</td></tr>
+<tr><td>Patterns</td><td>Two pointers, sliding window, prefix sums, binary search</td></tr>
+<tr><td>Trees</td><td>Binary trees, BST, heaps, tries, traversals</td></tr>
+<tr><td>Graphs</td><td>BFS, DFS, topological sort, shortest paths, union-find</td></tr>
+<tr><td>Advanced</td><td>Backtracking, greedy, dynamic programming, intervals</td></tr>
+</tbody></table>
+<p><b>Practice target:</b> 250–350 carefully selected problems over time. Focus on explaining the approach, complexity, edge cases and alternatives—not memorizing solutions.</p>
+<ul><li><a href="https://leetcode.com/" target="_blank" rel="noopener">LeetCode</a></li><li><a href="https://neetcode.io/roadmap" target="_blank" rel="noopener">NeetCode roadmap</a></li><li><a href="https://visualgo.net/en" target="_blank" rel="noopener">VisuAlgo visualizations</a></li></ul>
+</section>
+
+<section class="card" id="design">
+<h2>6. Software architecture and system design</h2>
+<h3>Low-level design</h3>
+<div class="checklist">
+<label><input type="checkbox">SOLID, DRY, KISS, composition over inheritance</label>
+<label><input type="checkbox">Factory, Strategy, Observer, Adapter, Decorator and Repository patterns</label>
+<label><input type="checkbox">Dependency injection, modularity, clean architecture and DDD</label>
+<label><input type="checkbox">UML, sequence diagrams, domain models and API contracts</label>
+</div>
+<h3>High-level design and distributed systems</h3>
+<div class="checklist">
+<label><input type="checkbox">Monolith, modular monolith, microservices and service boundaries</label>
+<label><input type="checkbox">Load balancing, API gateways, caching and CDNs</label>
+<label><input type="checkbox">Queues, Kafka/RabbitMQ, event-driven architecture and delivery semantics</label>
+<label><input type="checkbox">CAP theorem, consistency, distributed transactions and sagas</label>
+<label><input type="checkbox">Replication, sharding, partitioning and data ownership</label>
+<label><input type="checkbox">Retries, timeouts, circuit breakers, bulkheads and idempotency</label>
+<label><input type="checkbox">Availability, reliability, observability, SLOs and incident response</label>
+</div>
+<h4>Design exercises</h4><ul><li>URL shortener</li><li>WhatsApp-style messaging service</li><li>Video streaming platform</li><li>Payment and order processing system</li><li>Notification service</li><li>Multi-tenant SaaS platform</li><li>AI chatbot platform at scale</li></ul>
+<h4>Resources</h4><ul><li><a href="https://github.com/donnemartin/system-design-primer" target="_blank" rel="noopener">System Design Primer</a></li><li><a href="https://refactoring.guru/design-patterns" target="_blank" rel="noopener">Refactoring.Guru design patterns</a></li><li><i>Designing Data-Intensive Applications</i> — Martin Kleppmann</li></ul>
+</section>
+
+<section class="card" id="cloud">
+<h2>7. Cloud, DevOps and production operations</h2>
+<div class="checklist">
+<label><input type="checkbox">Linux shell, processes, permissions, networking and troubleshooting</label>
+<label><input type="checkbox">Git workflows, branching, rebasing, reviews and release management</label>
+<label><input type="checkbox">Docker images, containers, volumes, networks and Compose</label>
+<label><input type="checkbox">Kubernetes pods, deployments, services, ingress and configuration</label>
+<label><input type="checkbox">CI/CD pipelines, automated tests, artifact management and rollback</label>
+<label><input type="checkbox">AWS fundamentals: IAM, VPC, compute, storage, databases and monitoring</label>
+<label><input type="checkbox">Infrastructure as code with Terraform</label>
+<label><input type="checkbox">Metrics, logs, traces, dashboards, alerting and incident response</label>
+<label><input type="checkbox">Secrets management, TLS, encryption and least-privilege access</label>
+</div>
+<h4>LinkedIn Learning</h4>
+<div class="course"><a class="title" href="https://www.linkedin.com/learning/paths/mlops-essentials-for-developers-and-ai-engineers-tools-pipelines-security" target="_blank" rel="noopener">MLOps Essentials for Developers and AI Engineers</a><div class="meta">10 courses · about 18 hours</div><p>Docker, Kubernetes, MLflow, AI pipelines, deployment, monitoring and security.</p></div>
+<div class="course"><a class="title" href="https://www.linkedin.com/learning/paths/getting-started-with-cloud-development" target="_blank" rel="noopener">Getting Started with Cloud Development</a><div class="meta">4 courses · about 7 hours</div><p>Introduces AWS, Azure and Google Cloud concepts for developers. Check the path's current status before starting.</p></div>
+<h4>Official resources</h4><ul><li><a href="https://docs.docker.com/get-started/" target="_blank" rel="noopener">Docker getting started</a></li><li><a href="https://kubernetes.io/docs/tutorials/" target="_blank" rel="noopener">Kubernetes tutorials</a></li><li><a href="https://docs.aws.amazon.com/" target="_blank" rel="noopener">AWS documentation</a></li><li><a href="https://developer.hashicorp.com/terraform/docs" target="_blank" rel="noopener">Terraform documentation</a></li><li><a href="https://docs.github.com/en/actions" target="_blank" rel="noopener">GitHub Actions</a></li></ul>
+</section>
+
+<section class="card" id="ml">
+<h2>8. AI and machine learning foundations</h2>
+<h3>Math essentials</h3><ul><li>Vectors, matrices, dot products and matrix multiplication</li><li>Probability, distributions, conditional probability and Bayes' theorem</li><li>Mean, variance, standard deviation and statistical testing basics</li><li>Derivatives, gradients and gradient descent intuition</li></ul>
+<h3>Machine learning</h3>
+<div class="checklist">
+<label><input type="checkbox">Supervised vs unsupervised learning</label>
+<label><input type="checkbox">Regression, classification, clustering and dimensionality reduction</label>
+<label><input type="checkbox">Linear/logistic regression, decision trees, random forests, SVM, K-means</label>
+<label><input type="checkbox">Train/validation/test splits, cross-validation and data leakage</label>
+<label><input type="checkbox">Accuracy, precision, recall, F1, ROC-AUC and confusion matrix</label>
+<label><input type="checkbox">Overfitting, underfitting, regularization and feature engineering</label>
+</div>
+<h3>Deep learning concepts</h3><ul><li>Neural networks, activation functions and backpropagation</li><li>CNN, RNN/LSTM concepts and transformer architecture</li><li>Attention, tensors, GPU basics and PyTorch workflows</li></ul>
+<h4>LinkedIn Learning</h4>
+<div class="course"><a class="title" href="https://www.linkedin.com/learning/paths/become-an-ai-engineer" target="_blank" rel="noopener">Become an AI Engineer</a><div class="meta">10 courses · about 30 hours</div><p>Broad path covering Python for data science, LLMs, fine-tuning, RAG, vector databases, cloud deployment and responsible AI.</p></div>
+<h4>Other resources</h4><ul><li><a href="https://www.coursera.org/specializations/machine-learning-introduction" target="_blank" rel="noopener">Andrew Ng — Machine Learning Specialization</a></li><li><a href="https://scikit-learn.org/stable/user_guide.html" target="_blank" rel="noopener">Scikit-learn user guide</a></li><li><a href="https://pytorch.org/tutorials/" target="_blank" rel="noopener">PyTorch tutorials</a></li><li><a href="https://www.3blue1brown.com/topics/linear-algebra" target="_blank" rel="noopener">3Blue1Brown — linear algebra</a></li></ul>
+</section>
+
+<section class="card" id="genai">
+<h2>9. Generative AI and AI application engineering</h2>
+<h3>LLM fundamentals and APIs</h3>
+<div class="checklist">
+<label><input type="checkbox">Tokens, tokenization, context windows, embeddings and inference</label>
+<label><input type="checkbox">Transformer and attention concepts; model strengths and limitations</label>
+<label><input type="checkbox">Prompt structure, few-shot examples, structured outputs and JSON schemas</label>
+<label><input type="checkbox">OpenAI, Anthropic, Gemini and open-weight model APIs</label>
+<label><input type="checkbox">Streaming, tool/function calling, retries, rate limits and token-cost tracking</label>
+<label><input type="checkbox">Model selection, latency, throughput, context and cost trade-offs</label>
+</div>
+<h3>RAG — Retrieval-Augmented Generation</h3>
+<div class="checklist">
+<label><input type="checkbox">Ingestion, parsing, cleaning, chunking and metadata</label>
+<label><input type="checkbox">Embedding models and vector stores: pgvector, Qdrant, Pinecone, FAISS</label>
+<label><input type="checkbox">Semantic search, keyword search, hybrid search and reranking</label>
+<label><input type="checkbox">Context construction, source citations and grounded responses</label>
+<label><input type="checkbox">RAG evaluation, retrieval quality, hallucination analysis and regression tests</label>
+</div>
+<h3>Agents, orchestration and MCP</h3>
+<div class="checklist">
+<label><input type="checkbox">Agent vs chatbot; tool use, planning, state and memory</label>
+<label><input type="checkbox">LangGraph workflows, checkpoints, retries and human approval</label>
+<label><input type="checkbox">Multi-agent collaboration and workflow orchestration trade-offs</label>
+<label><input type="checkbox">MCP clients, servers, tools, resources, prompts and permissions</label>
+<label><input type="checkbox">Prompt injection defense, tool authorization and sandboxing</label>
+</div>
+<h3>Production AI</h3>
+<div class="checklist">
+<label><input type="checkbox">Evaluation datasets, quality metrics, human review and tracing</label>
+<label><input type="checkbox">Guardrails, privacy, PII handling and responsible AI</label>
+<label><input type="checkbox">Caching, batching, model routing, quantization and latency optimization</label>
+<label><input type="checkbox">Fine-tuning vs RAG vs prompt engineering: choosing the right approach</label>
+<label><input type="checkbox">Deployment, monitoring, drift, fallback behavior and cost controls</label>
+</div>
+<h4>LinkedIn Learning — recommended order</h4>
+<div class="course"><a class="title" href="https://www.linkedin.com/learning/paths/building-generative-ai-skills-for-developers" target="_blank" rel="noopener">Building Generative AI Skills for Developers</a><div class="meta">7 courses · about 9 hours</div><p>LLMs, transformer concepts, RAG, vector databases and enterprise deployment.</p></div>
+<div class="course"><a class="title" href="https://www.linkedin.com/learning/fundamentals-of-ai-engineering-principles-and-practical-applications" target="_blank" rel="noopener">Fundamentals of AI Engineering: Principles and Practical Applications</a><div class="meta">4h 3m · Intermediate</div><p>Hands-on embeddings, vector stores, RAG, hybrid search, monitoring and CI/CD.</p></div>
+<div class="course"><a class="title" href="https://www.linkedin.com/learning/introduction-to-large-language-models-llms-and-prompt-engineering-by-pearson" target="_blank" rel="noopener">Introduction to Large Language Models (LLMs) and Prompt Engineering</a><div class="meta">4h 59m · Intermediate</div><p>LLM concepts, prompt engineering and RAG. Python familiarity is recommended.</p></div>
+<div class="course"><a class="title" href="https://www.linkedin.com/learning/paths/building-agentic-ai-systems-for-developers" target="_blank" rel="noopener">Building Agentic AI Systems for Developers</a><div class="meta">11 courses · about 16 hours</div><p>Agents that use tools, RAG, MCP, evaluation, safety and recovery.</p></div>
+<div class="course"><a class="title" href="https://www.linkedin.com/learning/paths/building-ai-agents-advanced-techniques-for-developers" target="_blank" rel="noopener">Building AI Agents: Advanced Techniques for Developers</a><div class="meta">4 courses · about 5 hours</div><p>Advanced agent workflows, LangGraph, MCP and agent-to-agent concepts.</p></div>
+<div class="course"><a class="title" href="https://www.linkedin.com/learning/advanced-ai-chatbots-build-evaluate-and-deploy-agents-rag-chatbots" target="_blank" rel="noopener">Advanced AI Chatbots: Build, Evaluate, and Deploy Agents RAG Chatbots</a><div class="meta">2h 39m · Beginner + Intermediate</div><p>Production-oriented RAG chatbot, citations, middleware, tracing and evaluation.</p></div>
+<div class="course"><a class="title" href="https://www.linkedin.com/learning/ai-for-react-developers" target="_blank" rel="noopener">AI for React Developers</a><div class="meta">1h 34m · Intermediate</div><p>Build streaming AI experiences with React, Next.js and the Vercel AI SDK.</p></div>
+<h4>Official AI resources</h4><ul><li><a href="https://platform.openai.com/docs/" target="_blank" rel="noopener">OpenAI API docs</a></li><li><a href="https://docs.anthropic.com/" target="_blank" rel="noopener">Anthropic docs</a></li><li><a href="https://ai.google.dev/gemini-api/docs" target="_blank" rel="noopener">Gemini API docs</a></li><li><a href="https://huggingface.co/learn" target="_blank" rel="noopener">Hugging Face courses</a></li><li><a href="https://docs.langchain.com/" target="_blank" rel="noopener">LangChain documentation</a></li><li><a href="https://docs.llamaindex.ai/" target="_blank" rel="noopener">LlamaIndex documentation</a></li><li><a href="https://langfuse.com/docs" target="_blank" rel="noopener">Langfuse observability</a></li><li><a href="https://docs.ragas.io/" target="_blank" rel="noopener">Ragas evaluation</a></li><li><a href="https://modelcontextprotocol.io/docs/getting-started/intro" target="_blank" rel="noopener">MCP documentation</a></li></ul>
+<div class="callout"><b>Recommended learning sequence:</b> Python basics → ML concepts → LLM APIs → embeddings and RAG → agent workflows → evaluation, security and deployment. Do not start with multi-agent frameworks before you can build and test a reliable single-agent workflow.</div>
+</section>
+
+<section class="card" id="projects">
+<h2>10. Portfolio projects</h2>
+<p class="sub">Build fewer projects with stronger engineering depth. Each should have a README, architecture diagram, tests, deployment instructions and a short demo.</p>
+<div class="course"><b>Project 1 — AI SaaS assistant</b><p>Next.js + TypeScript, NestJS, PostgreSQL, Redis, LLM API, streaming, auth, subscription limits and usage tracking.</p><p><b>Demonstrates:</b> full-stack architecture, product thinking, API design and AI integration.</p></div>
+<div class="course"><b>Project 2 — Enterprise document intelligence (RAG)</b><p>FastAPI, document ingestion, chunking, embeddings, vector database, hybrid search, reranking, citations and access control.</p><p><b>Demonstrates:</b> retrieval quality, data pipelines, evaluation and privacy.</p></div>
+<div class="course"><b>Project 3 — AI workflow / agent platform</b><p>LangGraph, tool calling, MCP, state persistence, human approval, audit trail, retries and execution monitoring.</p><p><b>Demonstrates:</b> orchestration, reliability, permissions and agent design.</p></div>
+<div class="course"><b>Project 4 — Scalable commerce backend</b><p>NestJS, PostgreSQL, Redis, queues or Kafka, payment-provider sandbox, idempotency, Docker, CI/CD and observability.</p><p><b>Demonstrates:</b> transactional workflows, distributed systems and production operations.</p></div>
+<div class="course"><b>Project 5 — AI code review assistant</b><p>GitHub integration, pull-request analysis, static analysis, secure tool access, structured findings and evaluation datasets.</p><p><b>Demonstrates:</b> developer tooling, LLM evaluation and secure integrations.</p></div>
+<h3>Definition of done for every project</h3>
+<div class="checklist">
+<label><input type="checkbox">Clear problem statement, requirements and architecture diagram</label>
+<label><input type="checkbox">Secure authentication, authorization and input validation</label>
+<label><input type="checkbox">Unit, integration and critical end-to-end tests</label>
+<label><input type="checkbox">Logs, metrics, error handling and health checks</label>
+<label><input type="checkbox">Dockerized setup and reproducible deployment</label>
+<label><input type="checkbox">CI/CD, secrets management and rollback strategy</label>
+<label><input type="checkbox">Performance, security and cost considerations documented</label>
+<label><input type="checkbox">README, API docs, demo and design trade-offs</label>
+</div>
+</section>
+
+<section class="card" id="interviews">
+<h2>11. Senior-level interview preparation</h2>
+<table><thead><tr><th>Interview area</th><th>What to prepare</th></tr></thead><tbody>
+<tr><td>DSA / coding</td><td>Patterns, complexity, edge cases, clean code and explaining trade-offs.</td></tr>
+<tr><td>JavaScript / TypeScript</td><td>Runtime, async behavior, types, memory, performance and debugging.</td></tr>
+<tr><td>Frontend</td><td>React rendering, architecture, state, performance, accessibility and testing.</td></tr>
+<tr><td>Backend</td><td>API design, concurrency, transactions, security, queues and reliability.</td></tr>
+<tr><td>System design</td><td>Requirements, capacity estimates, data model, APIs, scaling and failure modes.</td></tr>
+<tr><td>AI engineering</td><td>RAG design, retrieval metrics, agent safety, evaluation, latency and cost.</td></tr>
+<tr><td>Leadership</td><td>Code reviews, mentoring, technical decisions, ownership and incident handling.</td></tr>
+</tbody></table>
+<h3>Practice prompts</h3><ul><li>Design a multi-tenant SaaS application with role-based access.</li><li>Design a chat service with message delivery and presence.</li><li>Design a RAG service that answers questions from private documents.</li><li>How would you measure and reduce hallucinations in a production assistant?</li><li>When would you choose a modular monolith over microservices?</li><li>Describe a production incident, root cause, mitigation and prevention.</li></ul>
+</section>
+
+<section class="card" id="routine">
+<h2>12. Weekly study routine</h2>
+<p class="sub">Example for approximately 3 hours per day, six days per week. Scale the hours up or down.</p>
+<table><thead><tr><th>Daily block</th><th>Time</th><th>Activity</th></tr></thead><tbody>
+<tr><td>Problem solving</td><td>45 min</td><td>DSA practice and explanation</td></tr>
+<tr><td>Core learning</td><td>60 min</td><td>One syllabus topic or LinkedIn Learning lesson</td></tr>
+<tr><td>Hands-on build</td><td>60 min</td><td>Implement, test and document</td></tr>
+<tr><td>Revision</td><td>15 min</td><td>Notes, flashcards and weekly review</td></tr>
+</tbody></table>
+<h3>Weekly completion checklist</h3>
+<div class="checklist">
+<label><input type="checkbox">I completed the planned lessons and notes.</label>
+<label><input type="checkbox">I implemented at least one concept without copying a tutorial.</label>
+<label><input type="checkbox">I wrote or improved tests.</label>
+<label><input type="checkbox">I solved and reviewed DSA problems.</label>
+<label><input type="checkbox">I documented one technical decision or trade-off.</label>
+<label><input type="checkbox">I reviewed progress and planned next week.</label>
+</div>
+</section>
+
+<section class="card">
+<h2>LinkedIn Learning course checklist</h2>
+<p class="sub">Use LinkedIn Learning for guided instruction; use official documentation and projects to build depth. Course availability, duration and path contents can change by region and over time.</p>
+<div class="checklist">
+<label><input type="checkbox">Explore React.js Development</label>
+<label><input type="checkbox">Explore Web Development with Node.js</label>
+<label><input type="checkbox">Become a Full-Stack Web Developer</label>
+<label><input type="checkbox">Become an AI Engineer</label>
+<label><input type="checkbox">Building Generative AI Skills for Developers</label>
+<label><input type="checkbox">Fundamentals of AI Engineering</label>
+<label><input type="checkbox">Introduction to LLMs and Prompt Engineering</label>
+<label><input type="checkbox">Building Agentic AI Systems for Developers</label>
+<label><input type="checkbox">Building AI Agents: Advanced Techniques for Developers</label>
+<label><input type="checkbox">MLOps Essentials for Developers and AI Engineers</label>
+<label><input type="checkbox">Getting Started with Cloud Development</label>
+</div>
+<div class="callout"><b>Course selection tip:</b> You do not need to complete every LinkedIn Learning course. Pick one strong course or path for each skill area, then spend more time implementing and reviewing real projects.</div>
+</section>
+
+<footer>
+<p>Senior Software Developer + AI Engineer Roadmap · Prepared as a self-study guide</p>
+<p>LinkedIn Learning course links point to provider pages. Subscription access and course availability may vary. This roadmap is educational guidance, not a guarantee of a job title or promotion.</p>
+</footer>
+</main>
+</div>
+</div>
+<script>
+const boxes=[...document.querySelectorAll('input[type="checkbox"]')];
+function updateProgress(){const done=boxes.filter(x=>x.checked).length;const total=boxes.length;document.getElementById('progressBar').style.width=(total?done/total*100:0)+'%';document.getElementById('progressText').textContent=`${done} of ${total} topics completed (${total?Math.round(done/total*100):0}%)`;}
+boxes.forEach((box,i)=>{const key='senior-ai-roadmap-'+i;box.checked=localStorage.getItem(key)==='1';box.addEventListener('change',()=>{localStorage.setItem(key,box.checked?'1':'0');updateProgress();});});
+updateProgress();
+</script>
+</body>
+</html>
